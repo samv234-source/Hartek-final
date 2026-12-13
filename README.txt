@@ -11,7 +11,7 @@ TABS
 2. CNF Preparation — CNF type (Supply/Services), CNF particulars, item-level original PO vs amended PO calculation, GST, variation, budget balance, change reasons, client approval choices, BDR, and vendor comparison fields.
 3. CNF Register — generated CNFs, status, pending approver and approval action panel.
 4. Closed CNFs — CNFs closed by SCM with closure remarks and date.
-5. All Projects — project master. Project Head demo password: HARTEK.
+5. All Projects — project master.
 
 SOURCE WORKBOOK MAPPING
 The attached CNF.xlsx has sheets CNF, Sheet2, Calculation Sheet and CNF (2).
